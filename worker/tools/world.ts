@@ -56,7 +56,7 @@ export const worldTools: Record<string, Tool<WorldCall>> = {
     ({ world, personId: me }, input) => sendMessage(world, me, input.text),
   ),
   end_conversation: tool(
-    'Say goodbye and end your conversation. goodbye is the last thing you say to them: one plain line, with the plan if you made one. They get one message back, and then it is over.',
+    'Say goodbye and end your conversation. goodbye is the last thing you say to them: one plain line, with the plan if you made one in this conversation. They get one message back, and then it is over.',
     z.object({
       goodbye: z.string().trim().min(1).max(maxMessageLength),
       reason: reason.optional(),

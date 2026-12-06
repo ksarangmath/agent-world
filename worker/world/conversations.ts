@@ -528,7 +528,7 @@ export async function sendMessage(world: World, meId: string, text: string): Pro
     )
   }
   await say(world, talk, text, {
-    next: 'This has run long enough. Say goodbye with end_conversation, and name the plan if you made one.',
+    next: 'This has run long enough. Say goodbye with end_conversation, and name the plan if you made one today.',
   })
   return done(
     `Sent. Time to wrap up: when they answer, say goodbye with end_conversation. ${stopNow}: their answer reaches you once you stop.`,
@@ -601,7 +601,7 @@ export async function endConversation(
   if (talk.leaving) return lastWord(world, talk, goodbye)
   await say(world, talk, goodbye, {
     goodbye: true,
-    next: "They're leaving. Send one last message to say bye, and confirm the plan if you made one. That ends the conversation.",
+    next: "They're leaving. Send one last message to say bye, and confirm the plan if you made one today. That ends the conversation.",
   })
   await world.tx
     .update(conversations)
