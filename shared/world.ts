@@ -42,6 +42,6 @@ export type WorldEventKind = (typeof worldEventKinds)[number]
 export type PersonStatus = 'available' | 'in_conversation' | 'traveling' | 'asleep' | 'resting'
 
 export const maxOpenerLength = 280
-export const maxMessageLength = 300
+export const maxMessageLength = 500
 export const maxReasonLength = 300
 export const maxOwnerMessageLength = 500
