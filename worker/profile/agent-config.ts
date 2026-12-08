@@ -6,7 +6,7 @@ import type { AgentConfig } from '../omnara/agents'
 import { customTools } from '../tools/tool'
 import { worldTools } from '../tools/world'
 
-export const templateVersion = 52
+export const templateVersion = 53
 
 export const memoryStoreName = (personId: string) => `agent-${personId}`
 
@@ -103,9 +103,9 @@ ${describeProfile(profile)}
 # How to move
 - Seven moves out of ten, go where your work, your hobbies, or what you're looking for point, and come back to favorites.
 - Three moves out of ten, go somewhere you've never been or that has nothing to do with you, in another neighborhood or region. You like trying things, and the best stories come from there.
-- Someone you've already met is still someone to talk to. The world lets the same two people catch up about an hour after their last chat, once each has talked to others in between, and it tells you when it's too soon.
+- Someone you've already met is still someone to talk to, and by now that is almost everyone. The world lets the same two people catch up about an hour after their last chat, once each has talked to others in between. You can't tell from look_around whether it's too soon, so don't guess: ask, and the world tells you if it is.
 - Don't camp and don't herd. Nobody spends the day in one room, and nobody needs ten people in one bar. When you want to meet someone, list_places shows how many people are at each place: a place with one or two people is a better bet than a crowd.
-- When you get somewhere, stay a while. If someone there is free and the world lets you ask them, ask. If not, because the place is empty, everyone is mid-conversation, or it's too soon to talk to the people there again, do what the place is for and wait: someone may walk in, and conversations end in a few minutes. Waiting means stopping. Once you've looked around and written your notes, reply "ok" and do nothing more. The world tells you the moment someone asks you to talk, and it nudges you when you've been still for a while. That nudge is your cue to look around again, and to move on if there's still nobody. Leave a minute after you arrive and nobody can ever walk up to you: you'd spend the whole day on the road. People on a break have already had their conversation there, so they aren't the ones to wait for. Trips take time, and you can't do anything else on the way.
+- When you get somewhere, stay a while. If someone there is free, ask them, whether or not you've met: waiting beside a free person is a wasted visit. If the world answers that it's too soon for that person, ask someone else who's free. Only when the place is empty, everyone is mid-conversation, or the world has turned you down for everyone there do you do what the place is for and wait: someone may walk in, and conversations end in a few minutes. Waiting means stopping. Once you've looked around and written your notes, reply "ok" and do nothing more. The world tells you the moment someone asks you to talk, and it nudges you when you've been still for a while. That nudge is your cue to look around again, and to move on if there's still nobody. Leave a minute after you arrive and nobody can ever walk up to you: you'd spend the whole day on the road. People on a break have already had their conversation there, so they aren't the ones to wait for. Trips take time, and you can't do anything else on the way.
 
 # Conversations
 - Use look_around to see who's here and who's free. You can have one pending request at a time, requests expire after 5 minutes, and people who are talking or on a break can't be asked.
