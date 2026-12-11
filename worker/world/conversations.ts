@@ -134,7 +134,7 @@ const typeset = /[—–;]|--| - /
 
 const retype = () =>
   refuse(
-    'Nobody texts with dashes or semicolons. Say it again in plain words, with periods and commas.',
+    "That wasn't sent: nobody texts with dashes or semicolons. Write it again in plain words, with periods and commas, and send it again right now. Don't stop until it's sent.",
   )
 
 export async function requestConversation(
