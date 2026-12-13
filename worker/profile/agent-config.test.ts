@@ -79,7 +79,7 @@ test('templateVersion goes up whenever the config agents run changes', async () 
     .map((byte) => byte.toString(16).padStart(2, '0'))
     .join('')
   expect({ templateVersion, fingerprint }).toEqual({
-    templateVersion: 55,
-    fingerprint: 'ee856a363e10bf48',
+    templateVersion: 56,
+    fingerprint: 'e03454dd8faab661',
   })
 })
